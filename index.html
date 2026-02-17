@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uzum Market - Onlayn savdo markazi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="top-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="d-flex align-items-center gap-4">
+                        <a href="#" class="top-link">
+                            <i class="bi bi-geo-alt"></i>
+                            Shahar: Toshkent
+                        </a>
+                        <a href="#" class="top-link">
+                            <i class="bi bi-pin-map"></i>
+                            Topshirish punktlari
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-center justify-content-end gap-4">
+                        <a href="#" class="top-link">Savol-javoblar</a>
+                        <a href="#" class="top-link">Buyurtmalarim</a>
+                        <div class="language-selector">
+                            <i class="bi bi-globe"></i>
+                            <span>O'zbekcha</span>
+                            <i class="bi bi-chevron-down"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-lg-2 col-md-3 col-6">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <rect width="36" height="36" rx="10" fill="#7000ff"/>
+                                <circle cx="18" cy="18" r="8" fill="white"/>
+                                <circle cx="18" cy="18" r="4" fill="#7000ff"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">uzum</span>
+                        <span class="logo-market">market</span>
+                    </a>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <button class="catalog-btn w-100">
+                        <i class="bi bi-grid-3x3-gap"></i>
+                        <span>Katalog</span>
+                    </button>
+                </div>
+                <div class="col-lg-5 col-md-12">
+                    <div class="search-wrapper">
+                        <i class="bi bi-search search-icon"></i>
+                        <input 
+                            type="text" 
+                            class="search-input" 
+                            placeholder="Mahsulotlar va turkumlarni qidirish"
+                        >
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <div class="header-actions">
+                        <a href="#" class="header-action">
+                            <i class="bi bi-person-circle"></i>
+                            <span>Kirish</span>
+                        </a>
+                        <a href="#" class="header-action">
+                            <div class="icon-wrapper">
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <span>Saralangan</span>
+                        </a>
+                        <a href="#" class="header-action">
+                            <div class="icon-wrapper">
+                                <i class="bi bi-cart3"></i>
+                                <span class="badge-count">3</span>
+                            </div>
+                            <span>Savat</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <nav class="category-nav">
+        <div class="container">
+            <div class="category-list">
+                <a href="#" class="category-item active">
+                    <i class="bi bi-lightning-charge"></i>
+                    Aksiyalar
+                </a>
+                <a href="#" class="category-item">
+                    <i class="bi bi-phone"></i>
+                    Elektronika
+                </a>
+                <a href="#" class="category-item">
+                    <i class="bi bi-house"></i>
+                    Maishiy texnika
+                </a>
+                <a href="#" class="category-item">
+                    <i class="bi bi-bag"></i>
+                    Kiyim
+                </a>
+                <a href="#" class="category-item">
+                    <i class="bi bi-shop"></i>
+                    Poyabzal
+                </a>
+                <a href="#" class="category-item">
+                    <i class="bi bi-watch"></i>
+                    Aksessuarlar
+                </a>
+                <a href="#" class="category-item">
+                    <i class="bi bi-flower1"></i>
+                    Go'zallik
+                </a>
+                <a href="#" class="category-item">
+                    <i class="bi bi-heart-pulse"></i>
+                    Salomatlik
+                </a>
+                <a href="#" class="category-item">
+                    <i class="bi bi-house-door"></i>
+                    Uy-ro'zg'or
+                </a>
+                <a href="#" class="category-item">
+                    <i class="bi bi-controller"></i>
+                    O'yinchoqlar
+                </a>
+            </div>
+        </div>
+    </nav>
+    <section class="banner-section">
+        <div class="container">
+            <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="banner-slide banner-1">
+                            <div class="banner-content">
+                                <h2>Yangi yil aksiyalari</h2>
+                                <p>50% gacha chegirma</p>
+                                <button class="btn-banner">Xarid qilish</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="banner-slide banner-2">
+                            <div class="banner-content">
+                                <h2>Elektronika bo'limida</h2>
+                                <p>Maxsus takliflar</p>
+                                <button class="btn-banner">Ko'rish</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="banner-slide banner-3">
+                            <div class="banner-content">
+                                <h2>Bepul yetkazib berish</h2>
+                                <p>100 000 so'm dan yuqori xaridlarga</p>
+                                <button class="btn-banner">Buyurtma berish</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <section class="category-cards-section">
+        <div class="container">
+            <h2 class="section-title">Mashhur turkumlar</h2>
+            <div class="row g-3">
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="category-card">
+                        <div class="category-card-icon">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <h5>Smartfonlar</h5>
+                        <p>500+ mahsulot</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="category-card">
+                        <div class="category-card-icon">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <h5>Noutbuklar</h5>
+                        <p>300+ mahsulot</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="category-card">
+                        <div class="category-card-icon">
+                            <i class="bi bi-headphones"></i>
+                        </div>
+                        <h5>Audio</h5>
+                        <p>250+ mahsulot</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="category-card">
+                        <div class="category-card-icon">
+                            <i class="bi bi-tv"></i>
+                        </div>
+                        <h5>Televizorlar</h5>
+                        <p>180+ mahsulot</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Aksiya mahsulotlari</h2>
+                <a href="#" class="view-all">Barchasini ko'rish <i class="bi bi-arrow-right"></i></a>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="product-card">
+                        <div class="product-badge">-30%</div>
+                        <button class="product-wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-phone"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-title">iPhone 15 Pro Max 256GB</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <span>4.8 (230)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">14 500 000 so'm</span>
+                                <span class="price-old">20 000 000 so'm</span>
+                            </div>
+                            <div class="product-installment">
+                                <i class="bi bi-credit-card"></i>
+                                <span>1 450 000 so'm/oyiga</span>
+                            </div>
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i>
+                                Savatga
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="product-card">
+                        <div class="product-badge badge-new">Yangi</div>
+                        <button class="product-wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-laptop"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-title">MacBook Pro 14" M3 Pro</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <span>4.9 (156)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">28 000 000 so'm</span>
+                            </div>
+                            <div class="product-installment">
+                                <i class="bi bi-credit-card"></i>
+                                <span>2 800 000 so'm/oyiga</span>
+                            </div>
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i>
+                                Savatga
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="product-card">
+                        <div class="product-badge">-25%</div>
+                        <button class="product-wishlist active">
+                            <i class="bi bi-heart-fill"></i>
+                        </button>
+                        <div class="product-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-headphones"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-title">AirPods Pro 2nd generation</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <span>4.7 (892)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">3 200 000 so'm</span>
+                                <span class="price-old">4 200 000 so'm</span>
+                            </div>
+                            <div class="product-installment">
+                                <i class="bi bi-credit-card"></i>
+                                <span>320 000 so'm/oyiga</span>
+                            </div>
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i>
+                                Savatga
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="product-card">
+                        <div class="product-badge">-40%</div>
+                        <button class="product-wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-smartwatch"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-title">Apple Watch Series 9 GPS</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <span>4.8 (445)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">5 400 000 so'm</span>
+                                <span class="price-old">9 000 000 so'm</span>
+                            </div>
+                            <div class="product-installment">
+                                <i class="bi bi-credit-card"></i>
+                                <span>540 000 so'm/oyiga</span>
+                            </div>
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i>
+                                Savatga
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="product-card">
+                        <button class="product-wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-tablet"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-title">iPad Air 11" M2 128GB</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <span>4.9 (312)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">8 500 000 so'm</span>
+                            </div>
+                            <div class="product-installment">
+                                <i class="bi bi-credit-card"></i>
+                                <span>850 000 so'm/oyiga</span>
+                            </div>
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i>
+                                Savatga
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="product-card">
+                        <div class="product-badge badge-hit">Xit</div>
+                        <button class="product-wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-camera"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-title">Canon EOS R6 Mark II Body</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <span>5.0 (89)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">35 000 000 so'm</span>
+                            </div>
+                            <div class="product-installment">
+                                <i class="bi bi-credit-card"></i>
+                                <span>3 500 000 so'm/oyiga</span>
+                            </div>
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i>
+                                Savatga
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="product-card">
+                        <div class="product-badge">-20%</div>
+                        <button class="product-wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-keyboard"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-title">Logitech MX Keys Mechanical</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <span>4.6 (567)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">1 600 000 so'm</span>
+                                <span class="price-old">2 000 000 so'm</span>
+                            </div>
+                            <div class="product-installment">
+                                <i class="bi bi-credit-card"></i>
+                                <span>160 000 so'm/oyiga</span>
+                            </div>
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i>
+                                Savatga
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="product-card">
+                        <button class="product-wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-mouse"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-title">Logitech MX Master 3S</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <span>4.8 (734)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">1 200 000 so'm</span>
+                            </div>
+                            <div class="product-installment">
+                                <i class="bi bi-credit-card"></i>
+                                <span>120 000 so'm/oyiga</span>
+                            </div>
+                            <button class="btn-add-cart">
+                                <i class="bi bi-cart-plus"></i>
+                                Savatga
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="benefits-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="bi bi-truck"></i>
+                        </div>
+                        <h5>Tez yetkazib berish</h5>
+                        <p>1-3 kun ichida yetkazib beramiz</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h5>Kafolat</h5>
+                        <p>Barcha mahsulotlarga rasmiy kafolat</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="bi bi-credit-card"></i>
+                        </div>
+                        <h5>Bo'lib to'lash</h5>
+                        <p>12 oygacha bo'lib to'lash imkoniyati</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="bi bi-headset"></i>
+                        </div>
+                        <h5>24/7 qo'llab-quvvatlash</h5>
+                        <p>Har qanday savolingizga javob beramiz</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-section">
+                        <a href="#" class="footer-logo">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <rect width="32" height="32" rx="8" fill="#7000ff"/>
+                                <circle cx="16" cy="16" r="7" fill="white"/>
+                                <circle cx="16" cy="16" r="3.5" fill="#7000ff"/>
+                            </svg>
+                            <span>uzum market</span>
+                        </a>
+                        <p class="footer-description">O'zbekistondagi eng yirik onlayn savdo platformasi</p>
+                        <div class="social-links">
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-telegram"></i></a>
+                            <a href="#"><i class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-section">
+                        <h5>Uzum Market</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Biz haqimizda</a></li>
+                            <li><a href="#">Topshirish punktlari</a></li>
+                            <li><a href="#">Vakansiyalar</a></li>
+                            <li><a href="#">Ommaviy oferta</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-section">
+                        <h5>Xaridorlar uchun</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Qanday buyurtma qilish</a></li>
+                            <li><a href="#">To'lov usullari</a></li>
+                            <li><a href="#">Yetkazib berish</a></li>
+                            <li><a href="#">Qaytarish</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-section">
+                        <h5>Hamkorlik</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Sotuvchi bo'lish</a></li>
+                            <li><a href="#">Sotuvchi kabineti</a></li>
+                            <li><a href="#">Biznes uchun</a></li>
+                            <li><a href="#">API</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-section">
+                        <h5>Ilovani yuklab oling</h5>
+                        <div class="app-buttons">
+                            <a href="#" class="app-btn">
+                                <i class="bi bi-apple"></i>
+                                <div>
+                                    <small>Download on the</small>
+                                    <strong>App Store</strong>
+                                </div>
+                            </a>
+                            <a href="#" class="app-btn">
+                                <i class="bi bi-google-play"></i>
+                                <div>
+                                    <small>GET IT ON</small>
+                                    <strong>Google Play</strong>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="copyright">&copy; 2024 Uzum Market. Barcha huquqlar himoyalangan</p>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="payment-methods">
+                            <span>To'lov usullari:</span>
+                            <i class="bi bi-credit-card"></i>
+                            <i class="bi bi-paypal"></i>
+                            <i class="bi bi-wallet2"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <button class="scroll-top" id="scrollTop">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
